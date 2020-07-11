@@ -5,25 +5,30 @@
 
 # Welcome to the official Wiki of Space flight simulator
 
-this is Home page is not finished yet. will be finished Sunday, 12.07.2020
+This Wiki is our main data source. Data of rockets as well as instructions (in the future more) can be found here. 
 
-This Wiki currently shows the data used in our rockets. In the future all planned and active rockets will be listed here. 
+Instructions: 
+
+- [Modding](https://github.com/JKamue/SpaceFlight/wiki/Modding) 
+
+Rockets: 
+
+Cureently only the active rockets as well as the rockets under development are availible as a Wiki. All planned will be added in the future.
 
 Active rockets: 
 
-- Falcon 9 (Link + picture)
+- [Falcon 9](https://github.com/JKamue/SpaceFlight/wiki/Falcon-9)
 
-- Atlas V 401 (link + picture )
+- [Atlas V 401](https://github.com/JKamue/SpaceFlight/wiki/AtlasV-401)
 
-- V2 (link + picture)
+- [V2](https://github.com/JKamue/SpaceFlight/wiki/V2)
 
-- Antares230+ (Taurus II) (link + picture)
-- UFO (link + picture) (will be unavailible for most furure missions)
-- Electron (under develeopment)
+- [Antares230+ (Taurus II)](https://github.com/JKamue/SpaceFlight/wiki/Antares-230-) 
+- [UFO](https://github.com/JKamue/SpaceFlight/wiki/UFO) (will be unavailible for most future missions)
 
-Updated for V0.3
+ Under  development
 
-
+- Electron 
 
 Planned Rockets : 
 
@@ -33,6 +38,8 @@ Planned Rockets :
 - Atlas Centaur (Mercury)
 - Delta IV 
 
-If you have anny suggestion pls let us know
+If you want to create your own rocket (no side boosters (like in Falcon Heavy or Arine 5) can be created) checkout the [Modding](https://github.com/JKamue/SpaceFlight/wiki/Modding) Wiki. 
 
-Rockets with radial attached boosters will be added later, du to technical reasons. 
+
+
+In the future level descriptions will be added. 
