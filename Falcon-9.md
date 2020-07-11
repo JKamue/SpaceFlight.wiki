@@ -8,7 +8,7 @@
 
 | category                                                  |     data      |
 | --------------------------------------------------------- | :-----------: |
-| payload to LEO (satge 1 expansion / with booster landing) | 22,8T / 15,6T |
+| payload to LEO (stage 1 expansion / with booster landing) | 22,8T / 15,6T |
 | liftoff height                                            |      70m      |
 | liftoff mass                                              |   549,054T    |
 | diameter (booster)                                        |     3,66m     |

@@ -1,3 +1,12 @@
+<<<<<<< HEAD
+=======
+<h1 align="center">
+  <br>
+  <img src="https://jkamue.de/logos/spaceflight_logo.png" alt="Logo" width="400">
+</h1>
+
+
+>>>>>>> e8f776a1bc27064f192e879bcb1286a090f0849f
 # Welcome to the official Wiki of Space flight simulator
 
 this is Home page is not finished yet. will be finished Sunday, 12.07.2020
@@ -31,4 +40,7 @@ Planned Rockets :
 If you have anny suggestion pls let us know
 
 Rockets with radial attached boosters will be added later, du to technical reasons. 
+<<<<<<< HEAD
 
+=======
+>>>>>>> e8f776a1bc27064f192e879bcb1286a090f0849f
