@@ -42,3 +42,5 @@ An additional kickstage named Curie is possible. An upgraded kickstage named "Ph
 https://www.spacelaunchreport.com/electron.html#config
 
 https://www.youtube.com/watch?v=5ZcZoDFYjXc&t=1
+
+https://www.rocketlabusa.com/assets/Uploads/Rocket-Lab-Payload-Users-Guide-6.4.pdf
