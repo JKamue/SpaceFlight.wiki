@@ -7,6 +7,10 @@
 
 This Wiki is our main data source. Data of rockets as well as instructions (in the future more) can be found here. 
 
+Guides:
+
+- [UI](https://github.com/JKamue/SpaceFlight/wiki/UI)
+
 Instructions: 
 
 - [Modding](https://github.com/JKamue/SpaceFlight/wiki/Modding) 
