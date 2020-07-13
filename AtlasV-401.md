@@ -28,6 +28,13 @@
 | propellant (centaur (type))   |  LH2 / LOX  |
 | ISP (centaur (vacuum))        |    ~450s    |
 | burn time (centaur)           |    ~835s    |
+| fairing height                |    11,2m    |
+| fairing diameter              |    3,73m    |
+| fairing volume                |      ?      |
+| cd upside                     |    0,25     |
+| area upside                   |    13,85    |
+| cd side                       |    0,42     |
+| area side                     |      ?      |
 
 ### additional information
 

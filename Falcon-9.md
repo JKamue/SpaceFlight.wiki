@@ -28,6 +28,13 @@
 | propellant (stage 2 (type))                               |  RP-1 / LOX   |
 | ISP (stage 2 (vacuum))                                    |     ~348s     |
 | burn time (stage 2)                                       |     ~397s     |
+| fairing height                                            |     5,18m     |
+| fairing diameter                                          |      4m       |
+| fairing volume                                            |       ?       |
+| cd upside                                                 |     0,25      |
+| area upside                                               |      21       |
+| cd side                                                   |     0,42      |
+| area side                                                 |      259      |
 
 ### additional information
 

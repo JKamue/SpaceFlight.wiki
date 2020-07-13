@@ -30,6 +30,11 @@ Picture will be added when the launcher is avalible.
 | burn time (stage 2)               |    504s    |
 | fairing height                    |    2,5m    |
 | fairing diamerter                 |    1,2m    |
+| fairing volume                    |     ?      |
+| cd upside                         |    0,25    |
+| area upside                       |    1,13    |
+| cd side                           |    0,42    |
+| area side                         |     ?      |
 
 ### additional information
 

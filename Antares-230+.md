@@ -28,6 +28,13 @@
 | propellant (stage 2 (type))  | solid HTPB  |
 | ISP (stage 2 (vacuum))       |    300s     |
 | burn time (stage 2)          |    155s     |
+| fairing height               |     9,9     |
+| fairing diameter             |     3,9     |
+| fairing volume               |      ?      |
+| cd upside                    |    0,25     |
+| area upside                  |    13,85    |
+| cd side                      |    0,42     |
+| area side                    |   218,31    |
 
 ### additional information
 
