@@ -16,9 +16,9 @@ You can find all rockets in the Data/Rockets folder. The properties as well as t
 | Height        | Float     | The height of the rocket in metres |
 | Width         | Float     | The maximum diameter of the rocket in metres |
 | Thrust        | Float     | The thrust of the rocket in newton |
-| Weight        | Float     | The weight of the fully fueld rocket withou payload in kg |
+| Weight        | Float     | The weight of the fully fueled rocket without payload in kg |
 | FuelWeight    | Float     | The fuel weight of the rocket in kg, it will slowly be subtracted from the weight during flight according to thrust level |
-| ButnTime      | Float     | The average burn time of the rocket until MECO |
+| BurnTime      | Float     | The average burn time of the rocket until MECO |
 | DragProperties | DragProperties | Used to calculate the approximate drag of the rocket |
 | ThrustAreas | ThrustArea[] | Tells the program where to draw the rockets flames |
 | Sprite | RocketSpritePiece[] | A List of different colored Polygons that are drawn all at once and look like the rocket |
@@ -69,7 +69,7 @@ You can find a small video tutorial [here](https://www.youtube.com/watch?v=pRh0u
 
 ## How Levels are defined
 
-Levels are really just a collection of rockets and planets. The rockets are placed at a coordinate and a momentum and the planets are just Circles with a color a psition, a Mass and a Radius:
+Levels are really just a collection of rockets and planets. The rockets are placed at a coordinate and a momentum and the planets are just Circles with a color a position, a Mass and a Radius:
 
 **Level**
 

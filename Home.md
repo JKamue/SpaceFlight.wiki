@@ -17,7 +17,7 @@ Instructions:
 
 Rockets: 
 
-Cureently only the active rockets as well as the rockets under development are availible as a Wiki. All planned will be added in the future. Also, the fairing parameters will be added to all rockets soon.
+Currently only the active rockets as well as the rockets under development are available as a Wiki. All planned will be added in the future. Also, the fairing parameters will be added to all rockets soon.
 
 Active rockets: 
 
@@ -28,7 +28,7 @@ Active rockets:
 - [V2](https://github.com/JKamue/SpaceFlight/wiki/V2)
 
 - [Antares230+ (Taurus II)](https://github.com/JKamue/SpaceFlight/wiki/Antares-230-) 
-- [UFO](https://github.com/JKamue/SpaceFlight/wiki/UFO) (will be unavailible for most future missions)
+- [UFO](https://github.com/JKamue/SpaceFlight/wiki/UFO) (will be unavailable for most future missions)
 
  Under  development
 
@@ -42,7 +42,7 @@ Planned Rockets :
 - Atlas Centaur (Mercury)
 - Delta IV 
 
-If you want to create your own rocket (no side boosters (like in Falcon Heavy or Arine 5) can be created) checkout the [Modding](https://github.com/JKamue/SpaceFlight/wiki/Modding) Wiki. 
+If you want to create your own rocket (no side boosters (like in Falcon Heavy or Ariane 5) can be created) checkout the [Modding](https://github.com/JKamue/SpaceFlight/wiki/Modding) Wiki. 
 
 
 
