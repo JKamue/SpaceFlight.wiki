@@ -17,7 +17,7 @@ Instructions:
 
 Rockets: 
 
-Currently only the active rockets as well as the rockets under development are available as a Wiki. All planned will be added in the future. Also, the fairing parameters will be added to all rockets soon.
+Currently only the active rockets as well as the rockets under development are available as a Wiki. All planned will be added in the future. 
 
 Active rockets: 
 
