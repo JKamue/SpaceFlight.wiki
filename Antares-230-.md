@@ -1,4 +1,4 @@
-# 							Antares 230+ [Taurus II]
+# 							Antares 230+ 
 
 ![Abtares](https://i.ibb.co/rMG7q8b/Abtares.png)
 
@@ -38,7 +38,7 @@
 
 ### additional information
 
-Antares (Taurus II) uses a SRB (Castor 30XL) as an upper stage. This has no Thrust-Vector-Control, but there is a RCS. The SRB cannot be shut or throttled down.
+Antares ( uses a SRB (Castor 30XL) as an upper stage. This has no Thrust-Vector-Control, but there is a RCS. The SRB cannot be shut or throttled down.
 
 
 
