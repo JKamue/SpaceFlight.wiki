@@ -42,6 +42,16 @@ Planned Rockets :
 - Atlas Centaur (Mercury)
 - Delta IV 
 
+Ideas for more rockets (not planned/ might not be added)
+
+- Sea Dragon
+- Launcher One 
+- Pegasus XL
+- Minotaur
+- Falcon 1
+- Astra
+- Zenit 
+
 If you want to create your own rocket (no side boosters (like in Falcon Heavy or Ariane 5) can be created) checkout the [Modding](https://github.com/JKamue/SpaceFlight/wiki/Modding) Wiki. 
 
 
