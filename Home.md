@@ -17,7 +17,7 @@ Instructions:
 
 Rockets: 
 
-Currently only the active rockets as well as the rockets under development are available as a Wiki. All planned will be added in the future. 
+Currently only the active rockets as well as the rockets under development are available as a Wiki. All rockets listed here will be added in future.
 
 Active rockets: 
 
